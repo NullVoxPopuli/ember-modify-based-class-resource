@@ -1,17 +1,8 @@
 {
   "solution": {
     "ember-modify-based-class-resource": {
-      "impact": "patch",
-      "oldVersion": "1.1.1",
-      "newVersion": "1.1.2",
-      "constraints": [
-        {
-          "impact": "patch",
-          "reason": "Appears in changelog section :bug: Bug Fix"
-        }
-      ],
-      "pkgJSONPath": "./ember-modify-based-class-resource/package.json"
+      "oldVersion": "1.1.2"
     }
   },
-  "description": "## Release (2025-05-10)\n\nember-modify-based-class-resource 1.1.2 (patch)\n\n#### :bug: Bug Fix\n* `ember-modify-based-class-resource`\n  * [#20](https://github.com/NullVoxPopuli/ember-modify-based-class-resource/pull/20) Remove unneeded peers ([@NullVoxPopuli](https://github.com/NullVoxPopuli))\n\n#### Committers: 1\n- [@NullVoxPopuli](https://github.com/NullVoxPopuli)\n"
+  "description": "\n\n\n\n"
 }
