@@ -1,4 +1,8 @@
 # Changelog
+
+
+
+
 ## Release (2025-05-10)
 
 ember-modify-based-class-resource 1.1.2 (patch)
