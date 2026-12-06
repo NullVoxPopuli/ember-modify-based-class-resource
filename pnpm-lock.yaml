@@ -7,7 +7,7 @@ settings:
 overrides:
   ember-eslint-parser: 0.2.5
   eslint-plugin-ember: github:ember-cli/eslint-plugin-ember#master
-  '@types/eslint': 7.29.0
+  '@types/eslint': 9.6.1
   mustache: ^4.2.0
 
 importers:
@@ -212,7 +212,7 @@ importers:
         version: 2.1.2(ember-source@4.11.0)
       ember-modify-based-class-resource:
         specifier: workspace:*
-        version: file:ember-modify-based-class-resource(@glimmer/component@1.1.2)(@glimmer/tracking@1.1.2)(@glint/template@1.2.1)(ember-resources@6.4.3)(ember-source@4.11.0)
+        version: file:ember-modify-based-class-resource(@glimmer/component@1.1.2)(@glint/template@1.2.1)(ember-resources@6.4.3)
       ember-resources:
         specifier: ^6.4.3
         version: 6.4.3(@ember/test-waiters@3.0.2)(@glimmer/component@1.1.2)(@glimmer/tracking@1.1.2)(@glint/template@1.2.1)(ember-source@4.11.0)
@@ -483,7 +483,7 @@ importers:
         version: 2.1.2(ember-source@4.11.0)
       ember-modify-based-class-resource:
         specifier: workspace:*
-        version: file:ember-modify-based-class-resource(@glimmer/component@1.1.2)(@glimmer/tracking@1.1.2)(@glint/template@1.2.1)(ember-resources@7.0.0)(ember-source@4.11.0)
+        version: file:ember-modify-based-class-resource(@glimmer/component@1.1.2)(@glint/template@1.2.1)(ember-resources@7.0.0)
       ember-resources:
         specifier: ^7.0.0
         version: 7.0.0(@glimmer/component@1.1.2)(@glimmer/tracking@1.1.2)(@glint/template@1.2.1)(ember-source@4.11.0)
@@ -2996,7 +2996,7 @@ packages:
     resolution: {integrity: sha512-F5z53uvRIF4dYfFfJP3a2Cqg+4P1dgJchJsFnsZE0eZp0LK8X7g2J0CsJHRgns+skpXOlM7n5vFGwkWCWj8qJg==}
     engines: {node: 12.* || >= 14}
     dependencies:
-      '@types/eslint': 7.29.0
+      '@types/eslint': 9.6.1
       find-up: 5.0.0
       fs-extra: 9.1.0
       proper-lockfile: 4.1.2
@@ -4212,11 +4212,11 @@ packages:
   /@types/eslint-scope@3.7.5:
     resolution: {integrity: sha512-JNvhIEyxVW6EoMIFIvj93ZOywYFatlpu9deeH6eSx6PE3WHYvHaQtmHmQeNw7aA81bYGBPPQqdtBm6b1SsQMmA==}
     dependencies:
-      '@types/eslint': 7.29.0
+      '@types/eslint': 9.6.1
       '@types/estree': 1.0.2
 
-  /@types/eslint@7.29.0:
-    resolution: {integrity: sha512-VNcvioYDH8/FxaeTKkM4/TiTwt6pBV9E3OfGmvaw8tPl0rrHCJ4Ll15HRT+pMiFAf/MLQvAzC+6RzUMEL9Ceng==}
+  /@types/eslint@9.6.1:
+    resolution: {integrity: sha512-FXx2pKgId/WyYo2jXw63kk7/+TY7u7AziEJxJAnSFzHlqTAS3Ync6SvgYAN/k4/PQpnnVuzoMuVnByKK2qp0ag==}
     dependencies:
       '@types/estree': 1.0.2
       '@types/json-schema': 7.0.13
@@ -16036,15 +16036,13 @@ packages:
     engines: {node: '>=12.20'}
     dev: true
 
-  file:ember-modify-based-class-resource(@glimmer/component@1.1.2)(@glimmer/tracking@1.1.2)(@glint/template@1.2.1)(ember-resources@6.4.3)(ember-source@4.11.0):
+  file:ember-modify-based-class-resource(@glimmer/component@1.1.2)(@glint/template@1.2.1)(ember-resources@6.4.3):
     resolution: {directory: ember-modify-based-class-resource, type: directory}
     id: file:ember-modify-based-class-resource
     name: ember-modify-based-class-resource
     peerDependencies:
-      '@glimmer/component': ^1.1.2
-      '@glimmer/tracking': ^1.1.2
+      '@glimmer/component': ^1.1.2 || >= 2.0.0
       ember-resources: '>= 6.4.0'
-      ember-source: '*'
     peerDependenciesMeta:
       '@glimmer/component':
         optional: true
@@ -16053,23 +16051,19 @@ packages:
       '@embroider/addon-shim': 1.8.6
       '@embroider/macros': 1.13.2(@glint/template@1.2.1)
       '@glimmer/component': 1.1.2(@babel/core@7.22.10)
-      '@glimmer/tracking': 1.1.2
       ember-resources: 6.4.3(@ember/test-waiters@3.0.2)(@glimmer/component@1.1.2)(@glimmer/tracking@1.1.2)(@glint/template@1.2.1)(ember-source@4.11.0)
-      ember-source: 4.11.0(@babel/core@7.22.10)(@glimmer/component@1.1.2)(@glint/template@1.2.1)(webpack@5.88.2)
     transitivePeerDependencies:
       - '@glint/template'
       - supports-color
     dev: false
 
-  file:ember-modify-based-class-resource(@glimmer/component@1.1.2)(@glimmer/tracking@1.1.2)(@glint/template@1.2.1)(ember-resources@7.0.0)(ember-source@4.11.0):
+  file:ember-modify-based-class-resource(@glimmer/component@1.1.2)(@glint/template@1.2.1)(ember-resources@7.0.0):
     resolution: {directory: ember-modify-based-class-resource, type: directory}
     id: file:ember-modify-based-class-resource
     name: ember-modify-based-class-resource
     peerDependencies:
-      '@glimmer/component': ^1.1.2
-      '@glimmer/tracking': ^1.1.2
+      '@glimmer/component': ^1.1.2 || >= 2.0.0
       ember-resources: '>= 6.4.0'
-      ember-source: '*'
     peerDependenciesMeta:
       '@glimmer/component':
         optional: true
@@ -16078,9 +16072,7 @@ packages:
       '@embroider/addon-shim': 1.8.6
       '@embroider/macros': 1.13.2(@glint/template@1.2.1)
       '@glimmer/component': 1.1.2(@babel/core@7.22.10)
-      '@glimmer/tracking': 1.1.2
       ember-resources: 7.0.0(@glimmer/component@1.1.2)(@glimmer/tracking@1.1.2)(@glint/template@1.2.1)(ember-source@4.11.0)
-      ember-source: 4.11.0(@babel/core@7.22.10)(@glimmer/component@1.1.2)(@glint/template@1.2.1)(webpack@5.88.2)
     transitivePeerDependencies:
       - '@glint/template'
       - supports-color
